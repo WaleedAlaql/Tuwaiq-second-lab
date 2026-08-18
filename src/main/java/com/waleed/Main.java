@@ -338,7 +338,6 @@ public class Main {
         for ( int i = 1; i <= n; i++ ) {
             System.out.print(t1 + " ");
 
-            // حساب الحد التالي
             long sum = t1 + t2;
             t1 = t2;
             t2 = sum;
